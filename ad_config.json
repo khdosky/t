@@ -3,6 +3,6 @@
   "isBannerEnabled": true,
   "isInterstitialEnabled": true,
   "isAppOpenEnabled": true,
-  "interstitialFrequency": 5,
+  "interstitialFrequency": 6,
   "appOpenFrequency": 3
 }
