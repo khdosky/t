@@ -1,8 +1,8 @@
 {
-  "isAdsEnabled": false,
-  "isBannerEnabled": false,
-  "isInterstitialEnabled": false,
-  "isAppOpenEnabled": false,
+  "isAdsEnabled": true,
+  "isBannerEnabled": true,
+  "isInterstitialEnabled": true,
+  "isAppOpenEnabled": true,
   "interstitialFrequency": 6,
   "appOpenFrequency": 3
 }
