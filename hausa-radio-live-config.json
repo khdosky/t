@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "ads_enabled": true,
+  "banner_enabled": true,
+  "native_enabled": true,
+  "interstitial_enabled": true,
+  "app_open_enabled": true,
+  "rewarded_enabled": true,
+  "rewarded_interstitial_enabled": true,
+  "interstitial_interval_seconds": 300,
+  "banner_ad_unit_id": "ca-app-pub-5096224919078346/5083179863",
+  "native_ad_unit_id": "ca-app-pub-5096224919078346/2429096366",
+  "interstitial_ad_unit_id": "ca-app-pub-5096224919078346/8830853189",
+  "app_open_ad_unit_id": "ca-app-pub-5096224919078346/8639281496",
+  "rewarded_ad_unit_id": "ca-app-pub-5096224919078346/2652457640",
+  "rewarded_interstitial_ad_unit_id": "ca-app-pub-5096224919078346/2700559103"
+}
